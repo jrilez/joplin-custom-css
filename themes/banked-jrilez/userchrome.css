@@ -1,0 +1,147 @@
+/* !! Generated mostly by AI !!
+/* For styling the entire Joplin app (except the rendered Markdown, which is defined in `userstyle.css`) */
+
+:root {
+    --nb-header-h: 48px;
+    --tags-header-h: 48px;
+}
+
+/* Left list bg color = #313640 */
+
+/* ========== LIST ========== */
+/* NOTEBOOKS */
+.sidebar-header-container[data-folder-id=""] {
+    align-items: center !important;
+    background-color: #c25f20;
+    box-sizing: border-box;
+    display: flex !important;
+    height: var(--nb-header-h) !important;
+    min-height: var(--nb-header-h) !important;
+    padding-bottom: 0 !important;
+    padding-top: 0 !important;
+}
+
+.sidebar-header-container[data-folder-id=""] > * {
+    align-items: center !important;
+    display: flex !important;
+    height: 100%;
+}
+
+/* Collapse-all and + buttons: centred on the same line */
+.sidebar-header-button.-collapseall,
+.sidebar-header-button.-newfolder {
+    align-items: center !important;
+    display: flex !important;
+    top: calc(var(--nb-header-h) / 2) !important;
+    transform: translateY(-50%) !important;
+}
+
+/* To prevent the note count color change from having a weird delay when hovering */
+.list-item-container,
+.list-item-container * {
+    transition: none !important;
+}
+
+/* Top-level notebooks, excluding Trash and the NOTEBOOKS header */
+.list-item-container.list-item-depth-1[data-folder-id]:not([data-folder-id=""]):not([data-folder-id="de1e7ede1e7ede1e7ede1e7ede1e7ede"]):not(.selected) {
+    background-color: #262a32 !important;
+}
+
+/* Hover colour for notebooks at level 2 and deeper */
+.list-item-container[data-folder-id][class*="list-item-depth-"]:not(.list-item-depth-0, .list-item-depth-1):hover {
+    background-color: #c25f20 !important;
+}
+
+.list-item-container .note-count-label {
+    color: #FF9B51 !important;
+    transition: none !important;
+}
+
+.list-item-container:hover .note-count-label:not(.list-item-depth-0):hover {
+    color: #262a32 !important;
+}
+
+/* TRASH */
+.list-item-container.list-item-container[data-folder-id="de1e7ede1e7ede1e7ede1e7ede1e7ede"]:not(.selected) {
+    /*background-color: #242830 !important;*/
+}
+
+/* Icon */
+.list-item-container[data-folder-id="de1e7ede1e7ede1e7ede1e7ede1e7ede"] .list-item [class*="fa-"] {
+    color: #c25f20 !important;
+}
+
+/* TAGS */
+.sidebar-header-container:has(.icon-tags) {
+    align-items: center !important;
+    background-color: #333333 !important;
+    box-sizing: border-box;
+    display: flex !important;
+    height: 100%;
+    min-height: 48px !important;
+    position: relative;
+    top: -5px;
+}
+
+/* Turn off Joplin's own hover on the inner element */
+.sidebar-header-container:has(.icon-tags) > *,
+.sidebar-header-container:has(.icon-tags) > *:hover {
+    background: transparent !important;
+}
+
+/* Hover on the full TAGS row instead */
+.sidebar-header-container:has(.icon-tags):hover {
+    background-color: #444444 !important;
+}
+
+/* Icon */
+.sidebar-header-container .icon-tags {
+    /*color: #FF5722 !important;*/
+}
+
+/* Text */
+.sidebar-header-container .icon-tags + * {
+    /*color: #FF5722 !important;*/
+}
+
+/* ========== CENTER ========== */
+/* "New note" button */
+.new-note-button {
+    background-color: #333333 !important;
+}
+
+/* "New to-do" button */
+.new-todo-button {
+    background-color: #333333 !important;
+}
+
+.new-note-button,
+.new-note-button *,
+.new-todo-button,
+.new-todo-button * {
+    color: #FFF !important;
+}
+
+/* Magnifying glass in the search box */
+.icon-search {
+    color: #333333 !important;
+}
+
+/* Calendar (sort-by) button */
+.sort-order-field-button {
+    background-color: #FFF !important;
+}
+
+.sort-order-field-button span {
+    color: #c25f20 !important;
+}
+
+
+.sort-order-reverse-button {
+    background-color: #c25f20 !important;
+}
+
+
+.sort-order-reverse-button span {
+    color: #FFF !important;
+}
